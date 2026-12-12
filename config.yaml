@@ -1,0 +1,14 @@
+#DB path
+db_path: "./chroma_db"
+
+#Inbox path
+inbox_path: "inbox"
+
+
+# variables
+collection_name: "Memour"
+
+
+# CHUNKING
+chunk_size: 5000
+chunk_overlap: 50
