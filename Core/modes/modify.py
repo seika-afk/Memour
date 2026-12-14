@@ -4,7 +4,7 @@ from Core.helpers.token_counter import total_tokens
 from Core.helpers.client_helper import create_client,add_to_collection
 from pathlib import Path
 
-def mode_add(text_,total_count,metadata_,usable_id,collection):
+def mode_modify(text_,total_count,metadata_,usable_id,collection):
 
     if len(text_)<total_count:
         chunks=chunk_text(text_)
