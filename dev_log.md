@@ -19,6 +19,6 @@ Followed some of the principles from book "pragmatic Programmer"
     - something like decorator pattern
 > Core
 
-- Write shy code, abstracted, dont reveal anything unnecessry to other modules.
+- Write shy code, abstracted, dont reveal anything unnecessary to other modules.
 
 - keep test cases integrated
