@@ -20,7 +20,9 @@ from Core.helpers.token_counter import total_tokens
 from Core.helpers.client_helper import create_client,add_to_collection
 from pathlib import Path
 
-from Core.modes.add_create import mode_add
+from Core.modes.add import mode_add
+from Core.modes.delete import mode_delete
+from Core.modes.modify import mode_modify
 # INITIALIZATION
 ROOT_DIR = Path(__file__).resolve().parents[2]
 CONFIG_PATH = ROOT_DIR / "config.yaml"
@@ -45,8 +47,8 @@ def create_memory(text_:str,metadata_:dict ,mode:int):
     if mode==0:
         mode_add(text_,total_count,metadata_,usable_id,collection)
     elif mode==1:
-        pass
+        mode_modify(text_,total_count,metadata_,usable_id,collection)
         # for modify
     else:
         # for deletion
-        pass
+        mode_delete(metadata_,collection)

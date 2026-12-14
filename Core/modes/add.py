@@ -19,3 +19,5 @@ def mode_add(text_,total_count,metadata_,usable_id,collection):
         id=usable_id
         # add to collection
         add_to_collection(collection,[text_],[id],[metadata_])
+
+
