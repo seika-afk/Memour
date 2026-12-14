@@ -9,23 +9,21 @@
 
 
 
-
-import chromadb
+import logging
 import time
 from pathlib import Path
-from numpy._core.numeric import size
 import yaml
-from Core.helpers.chunker_helper import chunk_text
 from Core.helpers.token_counter import total_tokens
-from Core.helpers.client_helper import create_client,add_to_collection
-from pathlib import Path
+from Core.helpers.client_helper import create_client
 
 from Core.modes.add import mode_add
 from Core.modes.delete import mode_delete
 from Core.modes.modify import mode_modify
 # INITIALIZATION
-ROOT_DIR = Path(__file__).resolve().parents[2]
+ROOT_DIR = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT_DIR / "config.yaml"
+
+logger = logging.getLogger(__name__)
 
 with open(CONFIG_PATH ,"r") as f:
     config=yaml.safe_load(f)
@@ -44,11 +42,16 @@ def create_memory(text_:str,metadata_:dict ,mode:int):
     usable_id=f"entry_{time.time()}"
     metadata_["timestamp"]=time.time()
 
+    logger.info("Processing memory request: mode=%s source=%s", mode, metadata_.get("source"))
+
     if mode==0:
         mode_add(text_,total_count,metadata_,usable_id,collection)
     elif mode==1:
         mode_modify(text_,total_count,metadata_,usable_id,collection)
         # for modify
-    else:
+    elif mode==2:
         # for deletion
         mode_delete(metadata_,collection)
+    else:
+        logger.error("Unsupported memory mode: %s", mode)
+        raise ValueError("mode must be 0 (add), 1 (modify), or 2 (delete)")

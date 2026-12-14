@@ -10,9 +10,10 @@ def mode_add(text_,total_count,metadata_,usable_id,collection):
         metadatas=[]
         ids=[]
         for i in range(len(chunks)):
-            metadatas[i]=metadata_
-            metadatas[i]["chunk_number"]=i
-            ids[i]=usable_id+str(i)
+            chunk_metadata = metadata_.copy()
+            chunk_metadata["chunk_number"] = i
+            metadatas.append(chunk_metadata)
+            ids.append(f"{usable_id}{i}")
         add_to_collection(collection,chunks,ids,metadatas)
 
     else:

@@ -9,7 +9,7 @@ Followed some of the principles from book "pragmatic Programmer"
 > Used config.yaml : binding files in Core
 
 - DRY : dont repeat  yourself
-    - essentially ,dont write the same value everywhere ,later to change it, you will have to locaate everywhere.
+    - essentially ,dont write the same value everywhere ,later to change it, you will have to locate everywhere.
     - eg. use config for values
 
 - Follow Orthogonality 
