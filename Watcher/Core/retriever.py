@@ -4,7 +4,7 @@ import yaml
 from Core.helpers.client_helper import create_client
 
 # INITIALIZATION
-ROOT_DIR = Path(__file__).resolve().parents[1]
+ROOT_DIR = Path(__file__).resolve().parents[2]
 CONFIG_PATH = ROOT_DIR / "config.yaml"
 
 logger = logging.getLogger(__name__)

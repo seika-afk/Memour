@@ -1,5 +1,0 @@
-- [x] create folders 
-  - [x] .chroma_db
-  - [x] ~/inbox
-- [ ] git init in inbox 
-- [ ] Start daemon ,directing to the inbox

@@ -20,7 +20,7 @@ from Core.modes.add import mode_add
 from Core.modes.delete import mode_delete
 from Core.modes.modify import mode_modify
 # INITIALIZATION
-ROOT_DIR = Path(__file__).resolve().parents[1]
+ROOT_DIR = Path(__file__).resolve().parents[2]
 CONFIG_PATH = ROOT_DIR / "config.yaml"
 
 logger = logging.getLogger(__name__)

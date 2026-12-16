@@ -3,7 +3,7 @@ import yaml
 from pathlib import Path
 
 # Get project root
-ROOT_DIR = Path(__file__).resolve().parents[2]
+ROOT_DIR = Path(__file__).resolve().parents[3]
 CONFIG_PATH = ROOT_DIR / "config.yaml"
 
 with open(CONFIG_PATH,"r") as f:
