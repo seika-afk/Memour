@@ -13,12 +13,12 @@ import logging
 import time
 from pathlib import Path
 import yaml
-from Core.helpers.token_counter import total_tokens
-from Core.helpers.client_helper import create_client
+from Watcher.Core.helpers.token_counter import total_tokens
+from Watcher.Core.helpers.client_helper import create_client
 
-from Core.modes.add import mode_add
-from Core.modes.delete import mode_delete
-from Core.modes.modify import mode_modify
+from Watcher.Core.modes.add import mode_add
+from Watcher.Core.modes.delete import mode_delete
+from Watcher.Core.modes.modify import mode_modify
 # INITIALIZATION
 ROOT_DIR = Path(__file__).resolve().parents[2]
 CONFIG_PATH = ROOT_DIR / "config.yaml"

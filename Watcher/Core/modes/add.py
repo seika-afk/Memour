@@ -1,11 +1,9 @@
-from Core.helpers.chunker_helper import chunk_text
-from Core.helpers.token_counter import total_tokens
-from Core.helpers.client_helper import create_client,add_to_collection
-from pathlib import Path
+from Watcher.Core.helpers.chunker_helper import chunk_text, config
+from Watcher.Core.helpers.client_helper import add_to_collection
 
 def mode_add(text_,total_count,metadata_,usable_id,collection):
 
-    if len(text_)<total_count:
+    if len(text_) > config["chunk_size"]:
         chunks=chunk_text(text_)
         metadatas=[]
         ids=[]

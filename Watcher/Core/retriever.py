@@ -1,7 +1,7 @@
 import logging
 from pathlib import Path
 import yaml
-from Core.helpers.client_helper import create_client
+from Watcher.Core.helpers.client_helper import create_client
 
 # INITIALIZATION
 ROOT_DIR = Path(__file__).resolve().parents[2]

@@ -13,12 +13,17 @@ with open(CONFIG_PATH,"r") as f:
     config=yaml.safe_load(f)
 ROOT="~"+"/"+config["inbox_path"]+"/"
 ROOT= Path(ROOT).expanduser().resolve()
+print(f"[DAEMON][CONFIG] Loaded configuration from: {CONFIG_PATH}")
+print(f"[DAEMON][CONFIG] Resolved inbox path: {ROOT}")
 
 async def main():
     print(f"[WATCHER] Watching: {ROOT}")
 
     async for changes in awatch(ROOT):
+        print(f"[DAEMON][WATCH] Filesystem event received: {changes}")
+        print("[DAEMON][WATCH] Starting change-processing cycle")
         await handle_changes(ROOT)
+        print("[DAEMON][WATCH] Change-processing cycle finished")
 
 
 if __name__ == "__main__":
