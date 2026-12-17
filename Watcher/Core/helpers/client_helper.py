@@ -11,7 +11,9 @@ CONFIG_PATH = ROOT_DIR / "config.yaml"
 with open(CONFIG_PATH,"r") as f:
     config=yaml.safe_load(f)
 
-
+def get_client(d):
+    client=chromadb.PersistentClient(str(d))
+    return client
 def create_client(dir):
     client=chromadb.PersistentClient(str(dir))
     collection= client.get_or_create_collection(

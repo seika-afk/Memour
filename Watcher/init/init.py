@@ -26,14 +26,10 @@ async def init_git():
 
 async def main():
 
-    print("STARTING----")
     db_dir.mkdir(parents=True,exist_ok=True)
     inbox_dir.mkdir(parents=True,exist_ok=True)
-    print("DIRECTORY CREATION COMPLETED")
-    print("INITIATING GIT")
+    print("---------GIT INITIALIZING")
     await init_git()
-
-    print("----Init Completed----")
 
 
 
@@ -41,6 +37,8 @@ async def main():
 
 if __name__ == "__main__":
     try:
+        print("---------STARTING")
         asyncio.run(main())
+        print("---------COMPLETED")
     except Exception as e:
-        print(e)
+        pass
