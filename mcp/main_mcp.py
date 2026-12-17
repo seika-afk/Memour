@@ -1,5 +1,13 @@
 from fastmcp import FastMCP
 
+from mcp.mcp_tools.health import register_health
+
+from mcp.mcp_tools.forget import register_forget
+
+from mcp.mcp_tools.remember import register_remember
+
+from mcp.mcp_tools.null import register_null
+
 mcp = FastMCP(
     name="memour",
     instructions="""
@@ -14,7 +22,10 @@ mcp = FastMCP(
     """
 )
 
-
+register_health(mcp)
+register_forget(mcp)
+register_remember(mcp)
+register_null(mcp)
 
 if __name__=="__main__":
     mcp.run()

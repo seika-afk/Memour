@@ -1,6 +1,6 @@
-from ..main_mcp import mcp
 
-@mcp.tool
-def health()->int:
-    "Returns the health of the mcp , whether its working well or not"
-    return 200
+def register_health(mcp):
+    @mcp.tool
+    def health() -> int:
+        """Checks whether Memour MCP is operational."""
+        return 200
