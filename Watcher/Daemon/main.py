@@ -15,6 +15,7 @@ ROOT="~"+"/"+config["inbox_path"]+"/"
 ROOT= Path(ROOT).expanduser().resolve()
 
 async def main():
+    print("----Starting Daemon---")
     async for changes in awatch(ROOT):
         await handle_changes(ROOT)
 

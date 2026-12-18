@@ -9,7 +9,7 @@ from Watcher.Daemon.files_helper import  gen_add, gen_delete, gen_modify
 # MAIN WATCHER
 async def catch_change(ROOT):
     process = subprocess.run(
-        ["git", "status", "--short"],
+        ["git", "status", "--short", "-z"],
         cwd=ROOT,
         capture_output=True,
         text=True,
@@ -20,12 +20,14 @@ async def catch_change(ROOT):
 
     files = []
 
-    for line in process.stdout.splitlines():
-        if len(line) < 4:
+    entries = process.stdout.split("\0")
+
+    for entry in entries:
+        if not entry:
             continue
 
-        status = line[:2]
-        path = line[3:].strip()
+        status = entry[:2]
+        path = entry[3:]
 
         files.append({
             "status": status,
@@ -33,7 +35,6 @@ async def catch_change(ROOT):
         })
 
     return files
-
 
 
 # PROCESS EACH
@@ -56,6 +57,7 @@ async def process_file(ROOT,path: str, status: str):
 
 # HANDLE CHANGE -> send for processing concurrently
 async def handle_changes(ROOT):
+    print("---Detected change")
     files = await catch_change(ROOT)
     if not files:
         return
