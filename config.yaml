@@ -12,3 +12,12 @@ collection_name: "Memour"
 # CHUNKING
 chunk_size: 5000
 chunk_overlap: 50
+
+
+##### AGENT SPECIFIC
+
+# MODEL
+model : "mistralai/mistral-5-nano"
+
+# url
+base_url : "https://openrouter.ai/api/v1"

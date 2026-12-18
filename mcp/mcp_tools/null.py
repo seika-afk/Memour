@@ -3,7 +3,7 @@ from pathlib import Path
 import yaml
 
 # INITIALIZATION
-ROOT_DIR = Path(__file__).resolve().parents[3]
+ROOT_DIR = Path(__file__).resolve().parents[2]
 CONFIG_PATH = ROOT_DIR / "config.yaml"
 
 

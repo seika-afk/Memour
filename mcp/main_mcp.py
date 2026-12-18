@@ -1,12 +1,19 @@
+import sys
+from pathlib import Path
+
 from fastmcp import FastMCP
 
-from mcp.mcp_tools.health import register_health
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
-from mcp.mcp_tools.forget import register_forget
+from mcp_tools.health import register_health
 
-from mcp.mcp_tools.remember import register_remember
+from mcp_tools.forget import register_forget
 
-from mcp.mcp_tools.null import register_null
+from mcp_tools.remember import register_remember
+
+from mcp_tools.null import register_null
 
 mcp = FastMCP(
     name="memour",
