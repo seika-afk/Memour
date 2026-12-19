@@ -1,10 +1,14 @@
+import os
+
+# removing the FASTAPI banner
+_log = os.open("agent.log", os.O_WRONLY | os.O_CREAT | os.O_APPEND)
+os.dup2(_log, 2)
 
 import sys
 from pathlib import Path
 
 from fastmcp import FastMCP
 
-# Project root: localagentone/
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 if str(PROJECT_ROOT) not in sys.path:
@@ -39,4 +43,4 @@ register_null(mcp)
 
 
 if __name__ == "__main__":
-    mcp.run(transport="stdio")
+    mcp.run(transport="stdio",show_banner=False)
