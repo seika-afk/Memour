@@ -4,7 +4,7 @@ An Autonomous Memory Agent , that
 - exposes memory via mcp  (MCP)
 - answers according to the memory, rather than reading whole directory (Agent/tui)
 
-
+Demo available as `demo.mp4`
 ## How to use 
 
 The insallation process is little tedious, ask clanker if you get stuck somewhere
