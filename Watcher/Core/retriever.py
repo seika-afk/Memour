@@ -33,3 +33,5 @@ def retrieve(query: str, n_results: int = 5):
     # returns -> id ,documents,metadatas[fileinfo]
     return results
     #return results["documents"][0] if results["documents"] else []
+
+
