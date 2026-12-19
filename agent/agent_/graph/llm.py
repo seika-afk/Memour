@@ -16,5 +16,5 @@ llm = ChatOpenAI(
     model=config["model"],
     base_url=config["base_url"],
     api_key=os.environ["API_KEY"],
-    max_completion_tokens=512
+    max_completion_tokens=256
 )

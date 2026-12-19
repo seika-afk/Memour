@@ -1,0 +1,21 @@
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 4.2.10                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                  🖥  Server:      memour, 4.2.10                              │
+│                  🚀 Deploy free: https://horizon.prefect.io                  │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[2;36m[12/19/26 16:21:57][0m[2;36m [0m[34mINFO    [0m Starting MCP server [32m'memour'[0m with  ]8;id=12723849;file:///home/seika/dread_space/AI_PROJECTS/localagentone/.venv/lib/python3.14/site-packages/fastmcp/server/mixins/transport.py\[2mtransport.py[0m]8;;\[2m:[0m]8;id=12723850;file:///home/seika/dread_space/AI_PROJECTS/localagentone/.venv/lib/python3.14/site-packages/fastmcp/server/mixins/transport.py#295\[2m295[0m]8;;\
+[2;36m                    [0m         transport [32m'stdio'[0m                  [2m                [0m
