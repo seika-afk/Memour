@@ -17,7 +17,7 @@ chunk_overlap: 50
 ##### AGENT SPECIFIC
 
 # MODEL
-model : "mistralai/mistral-5-nano"
+model : "qwen/qwen3-30b-a3b-instruct-2507"
 
 # url
 base_url : "https://openrouter.ai/api/v1"
